@@ -1,0 +1,24 @@
+id = "ybentech.mpx"
+name = "Mpx"
+version = "0.1.1"
+description = "Mpx single-file component support: .mpx file detection, syntax highlighting, outline, folding, and embedded script/style/json language services."
+authors = ["MaxLij"]
+categories = ["languages"]
+icon = "icon.svg"
+icon-dark = "icon_dark.svg"
+engines.openidea = "^1.27"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:mpx"]
+
+[[contributes.languages]]
+path = "languages/mpx.toml"
+
+[[contributes.providers]]
+kinds = ["injections"]
+languages = ["mpx"]
+
+[[contributes.fileIcons]]
+id = "mpx"
+patterns = ["*.mpx"]
+icon = "icons/mpx.svg"
+iconDark = "icons/mpx_dark.svg"

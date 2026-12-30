@@ -1,0 +1,10 @@
+id = "mpx"
+name = "Mpx"
+extensions = ["mpx"]
+line-comment = "//"
+block-comment = ["<!--", "-->"]
+indent = { tab-size = 2, insert-spaces = true }
+ui-mode = "Vue"
+
+[rainbow-brackets]
+tags = ["OpenTag", "CloseTag", "SelfClosingTag"]
