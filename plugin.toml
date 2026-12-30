@@ -3,6 +3,7 @@ name = "Mpx"
 version = "0.1.1"
 description = "Mpx single-file component support: .mpx file detection, syntax highlighting, outline, folding, and embedded script/style/json language services."
 authors = ["MaxLij"]
+license = "MIT"
 categories = ["languages"]
 icon = "icon.svg"
 icon-dark = "icon_dark.svg"
