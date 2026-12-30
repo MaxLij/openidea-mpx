@@ -2,7 +2,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 use openidea_plugin::syntax::SyntaxProvider;
-use openidea_plugin_ybentech_mpx::Mpx;
+use openidea_plugin_maxlij_mpx::Mpx;
 
 fn collect(dir: &Path, out: &mut Vec<PathBuf>) {
     let Ok(entries) = fs::read_dir(dir) else { return };

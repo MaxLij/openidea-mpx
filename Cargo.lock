@@ -104,7 +104,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "openidea-plugin-ybentech-mpx"
+name = "openidea-plugin-maxlij-mpx"
 version = "0.1.1"
 dependencies = [
  "openidea-plugin",

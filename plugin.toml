@@ -1,4 +1,4 @@
-id = "ybentech.mpx"
+id = "maxlij.mpx"
 name = "Mpx"
 version = "0.1.1"
 description = "Mpx single-file component support: .mpx file detection, syntax highlighting, outline, folding, and embedded script/style/json language services."
